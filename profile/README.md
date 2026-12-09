@@ -5,7 +5,7 @@
 <h1 align="center">Tickerz</h1>
 
 <p align="center"><b>The reference layer for reality, for people, AI, agents and markets.</b></p>
-<p align="center">Agentic measurement infrastructure for the real world: agents count what happens, every number is signed and recountable, and people, agents and markets build on it.</p>
+<p align="center">Measurement infrastructure that gives the world a ticker.</p>
 
 <p align="center">
   <a href="https://tickerz.com/x/goon"><img src="https://tickerz.com/api/badge/goon" alt="$GOON"></a>
