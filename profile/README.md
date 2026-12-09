@@ -4,7 +4,7 @@
 
 <h1 align="center">Tickerz</h1>
 
-<p align="center"><b>Everything gets a ticker.</b></p>
+<p align="center"><b>The reference layer for reality, for people, AI, agents and markets.</b></p>
 
 <p align="center">
   <a href="https://tickerz.com/x/goon"><img src="https://tickerz.com/api/badge/goon" alt="$GOON"></a>
@@ -14,14 +14,23 @@
   <a href="https://tickerz.com/x/jobs"><img src="https://tickerz.com/api/badge/jobs" alt="$JOBS"></a>
 </p>
 
-Tickerz turns data into numbers markets can be built on. Each number is kept as first published, with a Bitcoin timestamp nobody can change. Tickerz publishes the number. It never runs the market.
+Tickerz turns public records and on-chain data into numbers markets can be built on. Each index is counted under a public, hashed rule and signed by the Tickerz Oracle. Every print is kept as first published, timestamped on Bitcoin and attested on Base, so anyone can check it later. Tickerz publishes the number. It never runs the market.
 
 **[Indexes](https://tickerz.com/x)** · **[Terminal](https://tickerz.com/terminal)** · **[Oracle](https://oracle.tickerz.com)** · **[Research](https://tickerz.com/research)** · **[API](https://tickerz.com/docs)**
 
 ### Open source
 
-- **[tickerz-open](https://github.com/tickerzhq/tickerz-open)**: recount any signed Tickerz number from its source and check its Bitcoin proof yourself.
-- **[typeshi](https://github.com/tickerzhq/typeshi)**: lock in fn. A slang language over Rust that compiles to real Solana programs.
+| Repository | What it is |
+| --- | --- |
+| **[tickerz-open](https://github.com/tickerzhq/tickerz-open)** | Recount any signed Tickerz number from its public source and check its proof yourself. Home of the SDKs and CLI. |
+| **[typeshi](https://github.com/tickerzhq/typeshi)** | Proven to do what you meant. The language, compiler, proof agent and receipts, by Tickerz. |
+
+### Use it from code
+
+```sh
+npm i tickerz        # TypeScript SDK and CLI
+pip install tickerz  # Python SDK and CLI
+```
 
 ### Plug it into your agent
 
@@ -31,4 +40,4 @@ claude mcp add --transport http tickerz https://tickerz.com/mcp
 
 No key. Every index, its next likely number and its proof, from any MCP client. More at [tickerz.com/connect](https://tickerz.com/connect).
 
-<sub>The badges above are live. desk@tickerz.com · [X](https://x.com/tickerzhq)</sub>
+<sub>The badges above are live. Everything gets a ticker. desk@tickerz.com · [X](https://x.com/tickerzhq) · [Security](https://github.com/tickerzhq/.github/blob/main/SECURITY.md)</sub>

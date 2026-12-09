@@ -1,0 +1,20 @@
+name: Name a number
+description: Ask Tickerz to count something it does not publish yet.
+labels: [index-request]
+body:
+  - type: textarea
+    id: number
+    attributes:
+      label: The number
+      description: What should be counted, and how often.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source
+      description: Where the record lives, if you know.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
