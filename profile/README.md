@@ -4,8 +4,7 @@
 
 <h1 align="center">Tickerz</h1>
 
-<p align="center"><b>The reference layer for reality, for people, AI, agents and markets.</b></p>
-<p align="center">Measurement infrastructure for people, agents and markets. Everything gets a ticker.</p>
+<p align="center"><b>Verifiable reality for markets and AI.</b></p>
 
 <p align="center">
   <a href="https://tickerz.com/x/goon"><img src="https://tickerz.com/api/badge/goon" alt="$GOON"></a>
@@ -15,16 +14,16 @@
   <a href="https://tickerz.com/x/jobs"><img src="https://tickerz.com/api/badge/jobs" alt="$JOBS"></a>
 </p>
 
-Tickerz turns public records and on-chain data into numbers markets can be built on. Each index is counted under a public, hashed rule and signed by the Tickerz Oracle. Every print is kept as first published, timestamped on Bitcoin and attested on Base, so anyone can check it later. Tickerz publishes the number. It never runs the market.
+Tickerz counts the world, forecasts what comes next and proves each new number. It counts public records, blockchains and vendor data under public rules. The Oracle signs each reading and keeps the first publication alongside later revisions. Tickerz publishes the number and never runs the market.
 
-**[Indexes](https://tickerz.com/x)** · **[Terminal](https://tickerz.com/terminal)** · **[Oracle](https://oracle.tickerz.com)** · **[Research](https://tickerz.com/research)** · **[API](https://tickerz.com/docs)**
+**[Indexes](https://tickerz.com/x)** · **[Virgil](https://tickerz.com/virgil)** · **[Terminal](https://tickerz.com/terminal)** · **[Oracle](https://oracle.tickerz.com)** · **[Research](https://tickerz.com/research)** · **[API](https://tickerz.com/docs)**
 
 ### Open source
 
 | Repository | What it is |
 | --- | --- |
-| **[tickerz-open](https://github.com/tickerzhq/tickerz-open)** | Recount any signed Tickerz number from its public source and check its proof yourself. Home of the SDKs and CLI. |
-| **[typeshi](https://github.com/tickerzhq/typeshi)** | Proven to do what you meant. The language, compiler, proof agent and receipts, by Tickerz. |
+| **[tickerz-open](https://github.com/tickerzhq/tickerz-open)** | Recount supported indexes from their public sources and check proofs. Home of the SDKs and CLI. |
+| **[Tock](https://github.com/tickerzhq/tock)** | A language any AI can learn, change and teach to another AI. Try [Tock](https://tock.tickerz.com) and explore [Labs](https://labs.tickerz.com). |
 
 ### Use it from code
 
@@ -39,6 +38,6 @@ pip install tickerz  # Python SDK and CLI
 claude mcp add --transport http tickerz https://tickerz.com/mcp
 ```
 
-No key. Every index, its next likely number and its proof, from any MCP client. More at [tickerz.com/connect](https://tickerz.com/connect).
+No key. Read indexes, available forecasts and signed reports from an MCP client. More at [tickerz.com/connect](https://tickerz.com/connect).
 
 <sub>The badges above are live. Everything gets a ticker. desk@tickerz.com · [X](https://x.com/tickerzhq) · [Security](https://github.com/tickerzhq/.github/blob/main/SECURITY.md)</sub>
