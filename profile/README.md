@@ -27,7 +27,7 @@ python -m pip install tickerz
 tickerz verify layoffs 2026-12-19 --json
 ```
 
-The signature tells you what Tickerz published. A [public recount](https://tickerz.com/recount) checks the source again where the data allows it.
+The signature tells you what Tickerz published. A [public recount](https://github.com/tickerzhq/tickerz-open#recount-a-signed-number) checks the source again where the data allows it.
 
 ### How it works
 
