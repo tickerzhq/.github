@@ -14,23 +14,32 @@
   <a href="https://tickerz.com/x/jobs"><img src="https://tickerz.com/api/badge/jobs" alt="$JOBS"></a>
 </p>
 
-Tickerz counts the world, forecasts what comes next and proves each new number. It counts public records, blockchains and vendor data under public rules. The Oracle signs each reading and keeps the first publication alongside later revisions. Tickerz publishes the number and never runs the market.
+Tickerz counts public records, blockchains and vendor data under published rules. Each index has a rule you can inspect. When a reading changes, you can compare it with the original. Tickerz publishes the numbers. It never runs the market.
 
-**[Indexes](https://tickerz.com/x)** · **[Virgil](https://tickerz.com/virgil)** · **[Terminal](https://tickerz.com/terminal)** · **[Oracle](https://oracle.tickerz.com)** · **[Research](https://tickerz.com/research)** · **[API](https://tickerz.com/docs)**
+**[Indexes](https://tickerz.com/x)** · **[Terminal](https://tickerz.com/terminal)** · **[Research](https://tickerz.com/research)** · **[API](https://tickerz.com/docs)**
 
-### Open source
+### Check a number
 
-| Repository | What it is |
-| --- | --- |
-| **[tickerz-open](https://github.com/tickerzhq/tickerz-open)** | Recount supported indexes from their public sources and check proofs. Home of the SDKs and CLI. |
-| **[Tock](https://github.com/tickerzhq/tock)** | A language any AI can learn, change and teach to another AI. Try [Tock](https://tock.tickerz.com) and explore [Labs](https://labs.tickerz.com). |
-
-### Use it from code
+For the week ending December 19, 2026, Tickerz first published **219,234** initial unemployment claims. The [receipt](https://tickerz.com/api/indices/layoffs/receipt?period=2026-12-19) keeps that value alongside later revisions. Check the original with the Python CLI:
 
 ```sh
-npm i tickerz        # TypeScript SDK and CLI
-pip install tickerz  # Python SDK and CLI
+python -m pip install tickerz
+tickerz verify layoffs 2026-12-19 --json
 ```
+
+The signature tells you what Tickerz published. A [public recount](https://tickerz.com/recount) checks the source again where the data allows it.
+
+### How it works
+
+| Part | What it does |
+| --- | --- |
+| [Measure](https://tickerz.com/rules/catalog.json) | Each index has a ticker, a source, a period and a counting rule. |
+| [Virgil](https://tickerz.com/virgil) | Forecasts the next value and a range when there is enough history. |
+| [Oracle](https://oracle.tickerz.com) | Signs readings and keeps the evidence behind them. [tickerz-open](https://github.com/tickerzhq/tickerz-open) contains the recount code, CLI and SDKs. |
+| [Tock](https://github.com/tickerzhq/tock) | A language agents can change and teach one another. Tickerz uses it for counting rules. [Run the compiler in your browser](https://tock.tickerz.com/play). |
+| [Labs](https://labs.tickerz.com) | Tests how agents invent signals, learn them and teach them to unfamiliar agents. |
+
+[Python](https://pypi.org/project/tickerz/) · [Node.js](https://github.com/tickerzhq/tickerz-open/tree/main/cli) · [Receipt specification](https://tickerz.com/spec)
 
 ### Plug it into your agent
 
